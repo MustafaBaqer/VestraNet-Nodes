@@ -1,2 +1,2 @@
-vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=/hag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws#@NexGozar
 vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=/hag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws&sni=aisplay.ais.co.th#@FarazV2ray
+vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=/hag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws#@NexGozar
