@@ -1,8 +1,8 @@
-hy2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?sni=ma2.freeguard.org#%40OutlineReleasedKey%20%233
-hy2://e3690fe734c0c35f9a54c7c4@35.212.223.123:443?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%232
-hy2://62850eab-7d07-4bba-a589-59a2007d67c9@141.0.187.113:8443?sni=speedtestmark.com#%F0%9F%87%AA%F0%9F%87%AA%20%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A%20%7C%20EST%20%231
-hy2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#%40OutlineReleasedKey%20%232
 hy2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444?sni=www.lovelive-anime.jp#%F0%9F%9A%B9100%40v2ray_configs_pools
+hy2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?sni=ma2.freeguard.org#%40OutlineReleasedKey%20%233
+hy2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443?sni=dal3.freeguard.org#%40OutlineReleasedKey%20%234
+hy2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?sni=la.freeguard.org#%40OutlineReleasedKey%20%232
+hy2://62850eab-7d07-4bba-a589-59a2007d67c9@141.0.187.113:8443?sni=speedtestmark.com#%F0%9F%87%AA%F0%9F%87%AA%20%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A%20%7C%20EST%20%231
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%3E%3E%40oneclickvpnkeys%3A%3ATW
 hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%40OutlineReleasedKey%20%235
-hy2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443?sni=dal3.freeguard.org#%40OutlineReleasedKey%20%234
+hy2://e3690fe734c0c35f9a54c7c4@35.212.223.123:443?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%232
