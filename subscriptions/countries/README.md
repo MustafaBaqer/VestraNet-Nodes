@@ -8,7 +8,7 @@
 
 | Subscription | Active Nodes | Plain URL | Base64 Subscription URL |
 | :--- | :---: | :--- | :--- |
-| 🌐 **All Mix** | **5677** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt` |
+| 🌐 **All Mix** | **5679** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt` |
 
 ---
 
@@ -30,15 +30,15 @@
 | 12 | 🇦🇹 **Austria** | `AT` | **3** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/AT.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/AT-base64.txt` |
 | 13 | 🇧🇬 **Bulgaria** | `BG` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/BG.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/BG-base64.txt` |
 | 14 | 🇧🇷 **Brazil** | `BR` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/BR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/BR-base64.txt` |
-| 15 | 🇯🇵 **Japan** | `JP` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/JP.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/JP-base64.txt` |
-| 16 | 🇲🇽 **Mexico** | `MX` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/MX.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/MX-base64.txt` |
-| 17 | 🇳🇴 **Norway** | `NO` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/NO.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/NO-base64.txt` |
-| 18 | 🇸🇪 **Sweden** | `SE` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/SE.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/SE-base64.txt` |
-| 19 | 🇦🇷 **Argentina** | `AR` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/AR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/AR-base64.txt` |
-| 20 | 🇨🇴 **CO** | `CO` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/CO.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/CO-base64.txt` |
-| 21 | 🇬🇷 **Greece** | `GR` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/GR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/GR-base64.txt` |
-| 22 | 🇭🇷 **HR** | `HR` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/HR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/HR-base64.txt` |
-| 23 | 🇮🇱 **Israel** | `IL` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/IL.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/IL-base64.txt` |
+| 15 | 🇮🇱 **Israel** | `IL` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/IL.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/IL-base64.txt` |
+| 16 | 🇯🇵 **Japan** | `JP` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/JP.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/JP-base64.txt` |
+| 17 | 🇲🇽 **Mexico** | `MX` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/MX.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/MX-base64.txt` |
+| 18 | 🇳🇴 **Norway** | `NO` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/NO.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/NO-base64.txt` |
+| 19 | 🇸🇪 **Sweden** | `SE` | **2** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/SE.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/SE-base64.txt` |
+| 20 | 🇦🇷 **Argentina** | `AR` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/AR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/AR-base64.txt` |
+| 21 | 🇨🇴 **CO** | `CO` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/CO.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/CO-base64.txt` |
+| 22 | 🇬🇷 **Greece** | `GR` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/GR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/GR-base64.txt` |
+| 23 | 🇭🇷 **HR** | `HR` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/HR.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/HR-base64.txt` |
 | 24 | 🇳🇿 **New Zealand** | `NZ` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/NZ.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/NZ-base64.txt` |
 | 25 | 🇺🇦 **Ukraine** | `UA` | **1** | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/UA.txt` | `https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/countries/UA-base64.txt` |
 
