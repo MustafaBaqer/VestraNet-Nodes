@@ -1,5 +1,5 @@
+vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=79ce32eef8138ae8&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro#🇮🇳
 vless://3ac5ff49-ec6c-4eef-8924-28894a92643f@139.59.22.221:2096?type=xhttp&security=reality&sni=dl.google.com&fp=chrome&headers=chrome&pbk=fthV9nfYimNYutkSP3mnjSSgPGDUbimTiCbETLYMc20&sid=134f86ac&encryption=none#MoaV-bitchat-XHTTP-sep2820
 socks5://139.59.1.14:1080
 socks5://117.232.130.45:1080
-vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=79ce32eef8138ae8&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro#🇮🇳
 socks5://82.180.146.251:10800
