@@ -1,6 +1,6 @@
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?security=tls&alpn=h2&insecure=0&fp=chrome&type=grpc&serviceName=reserve&allowInsecure=0&sni=lv.bloody-vpn.fun#🇱🇻
 trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#🇱🇻
 vless://64b73520-b1f0-482d-8abd-3e3e4f030f98@31.76.104.239:24443?security=reality&encryption=none&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.onecloudstream.com&sid=630ef6ed156efe69#@ConfigV2RayNG
 vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@72.56.53.26:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=status74.killershop.shop&sid=1b2a3f#@NexGozar
 trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#🇱🇻
 vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.ubuntu.com&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&sid=0487227ce0c90d69&type=tcp&headerType=none#🇱🇻
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?security=tls&alpn=h2&insecure=0&fp=chrome&type=grpc&serviceName=reserve&allowInsecure=0&sni=lv.bloody-vpn.fun#🇱🇻
